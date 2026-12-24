@@ -4,8 +4,17 @@ import ServiceCard from "../components/ServiceCard";
 import { services } from "../data/services";
 import Trailers from "../components/Trailers";
 import { books } from "../data/books";
+import { useRef } from "react";
 
 export default function Home() {
+  const rowRef = useRef(null);
+
+  function scroll(direction) {
+    rowRef.current.scrollBy({
+      left: direction * rowRef.current.clientWidth * 0.8,
+      behavior: "smooth",
+    });
+  }
   return (
     <main>
       <section className="relative min-h-[80svh] md:min-h-[85vh] items-center bg-[url('/images/hero-img.jpeg')] bg-cover bg-center  pt-35 text-ivory px-6 md:px-16 pb-30 md:pb-40">
@@ -103,27 +112,31 @@ export default function Home() {
         <h5 className="font-heading font-semibold text-[40px] md:text-[68px] mb-[32px]  ">
           Featured books
         </h5>
-        <div className="hidden md:flex items-center gap-2 w-full justify-end">
+        <div className="hidden md:flex items-center gap-2 w-full justify-end mb-6">
           <button
+            onClick={() => scroll(-1)}
             type="button"
             aria-label="Previous books"
-            className="flex w-13 h-13 justify-center items-center rounded-full border border-orange bg-transparent cursor-pointer ">
-            <ArrowLeft size={20} />
+            className="group flex w-13 h-13 justify-center items-center rounded-full border border-orange bg-transparent cursor-pointer ">
+            <ArrowLeft size={20} className="transition-transform group-hover:translate-x-1" />
           </button>
           <button
+            onClick={() => scroll(1)}
             type="button"
             aria-label="Next books"
-            className="flex w-13 h-13 rounded-full border justify-center items-center border-orange bg-transparent cursor-pointer ">
-            <ArrowRight size={20} />
+            className="group flex w-13 h-13 rounded-full border justify-center items-center border-orange bg-transparent cursor-pointer ">
+            <ArrowRight size={20} className="transition-transform group-hover:translate-x-1" />
           </button>
         </div>
-        <div className="flex gap-5 md:gap-10 flex-row overflow-x-scroll">
+        <div
+          ref={rowRef}
+          className="flex gap-5 md:gap-8 flex-row overflow-x-scroll [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {books.map((book) => (
             <img
               key={book.id}
               src={book.image}
               alt={book.image}
-              className="aspect-2/3 object-cover h-[400px]  "
+              className="aspect-auto object-cover h-[400px]  "
             />
           ))}
         </div>

@@ -3,7 +3,7 @@ import ServiceCard from "../components/ServiceCard";
 
 export default function Services() {
   return (
-    <section className="bg-beige py-[60px] md:py-[120px] px-[8%] ">
+    <section className="bg-beige py-[120px] px-[8%] ">
       <div>
         <p className="font-bold tracking-[5px] text-[12px] mb-[18px] text-orange-dark ">
           — OUR SERVICES
