@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #12100e;
+  --color-ivory: #f6f1e8;
+  --color-beige: #ede5d7;
+  --color-card: #fffcf6;
+  --color-orange: #e86a17;
+  --color-orange-dark: #9a4308;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-sans: "Manrope", sans-serif;
+}
