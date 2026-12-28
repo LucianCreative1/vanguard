@@ -5,6 +5,7 @@ import { services } from "../data/services";
 import Trailers from "../components/Trailers";
 import { books } from "../data/books";
 import { useRef } from "react";
+import Reviews from "../components/Reviews";
 
 export default function Home() {
   const rowRef = useRef(null);
@@ -108,7 +109,7 @@ export default function Home() {
         </div>
       </section>
       <Trailers />
-      <section className="bg-ivory py-[64px] px-[24px] md:py-[96px] md:px-[8%] text-ink">
+      <section className="bg-beige py-[64px] px-[24px] md:py-[96px] md:px-[8%] text-ink">
         <h5 className="font-heading font-semibold text-[40px] md:text-[68px] mb-[32px]  ">
           Featured books
         </h5>
@@ -118,7 +119,7 @@ export default function Home() {
             type="button"
             aria-label="Previous books"
             className="group flex w-13 h-13 justify-center items-center rounded-full border border-orange bg-transparent cursor-pointer ">
-            <ArrowLeft size={20} className="transition-transform group-hover:translate-x-1" />
+            <ArrowLeft size={20} className="transition-transform group-hover:-translate-x-1" />
           </button>
           <button
             onClick={() => scroll(1)}
@@ -141,6 +142,7 @@ export default function Home() {
           ))}
         </div>
       </section>
+      <Reviews />
     </main>
   );
 }

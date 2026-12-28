@@ -5,7 +5,7 @@ const email = "vanguardliterary.publishing@gmail.com";
 
 export default function Footer() {
   return (
-    <footer className="bg-ink px-8 py-16  text-ivory space-y-5">
+    <footer className="bg-ink px-8 py-16  text-ivory space-y-5 border-t border-ivory/10">
       <div className="max-w-3xl text-center mx-auto">
         <h2 className="font-heading text-4xl md:text-6xl">
           Your story is written.Now let's help readers find it.
