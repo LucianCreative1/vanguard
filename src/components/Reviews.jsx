@@ -1,3 +1,5 @@
+import Reveal from "./Reveal";
+
 export default function Reviews() {
   const reviews = [
     {
@@ -28,30 +30,32 @@ export default function Reviews() {
 
   return (
     <section className="bg-beige text-ink py-[96px] px-[8%] ">
-      <p className="text-orange-dark text-[12px] tracking-[5px] font-bold mb-[18px] ">
-        — AUTHOR REVIEWS
-      </p>
-      <h5 className="font-heading text-[40px] md:text-[52px] mb-10 leading-[1.1] font-semibold ">
-        In our authors’ words
-      </h5>
+      <Reveal>
+        <p className="text-orange-dark text-[12px] tracking-[5px] font-bold mb-[18px] ">
+          — AUTHOR REVIEWS
+        </p>
+        <h5 className="font-heading text-[40px] md:text-[52px] mb-10 leading-[1.1] font-semibold ">
+          In our authors’ words
+        </h5>
+      </Reveal>
       <div className="grid md:grid-cols-2 gap-4">
-        {reviews.map((review) => (
-          <div
-            key={review.name}
-            className="max-w-205 bg-card border-t border-orange py-9 px-7 text-center flex flex-col items-center space-y-2 ">
-            <img
-              src={review.image}
-              alt={review.name}
-              className="w-30.5 h-30.5 rounded-full object-cover"
-            />
-            <p className="font-heading font-semibold leading-[1.4] my-[24px] text-[20px]">
-              "{review.words}"
-            </p>
-            <div className="text-[15px]">
-              <p className="font-bold">{review.name}</p>
-              <p>Author</p>
+        {reviews.map((review, index) => (
+          <Reveal key={review.name} delay={index * 150}>
+            <div className="max-w-205 bg-card border-t h-full border-orange py-9 px-7 text-center flex flex-col items-center space-y-2 ">
+              <img
+                src={review.image}
+                alt={review.name}
+                className="w-30.5 h-30.5 rounded-full object-cover"
+              />
+              <p className="font-heading font-semibold leading-[1.4] my-[24px] text-[20px]">
+                "{review.words}"
+              </p>
+              <div className="text-[15px]">
+                <p className="font-bold">{review.name}</p>
+                <p>Author</p>
+              </div>
             </div>
-          </div>
+          </Reveal>
         ))}
       </div>
     </section>

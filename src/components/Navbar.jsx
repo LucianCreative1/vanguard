@@ -44,8 +44,12 @@ export default function Navbar() {
           <Link to="/services" className="border-b border-[#E6DDCE] py-[17px]">
             Services
           </Link>
-          <Link className="border-b border-[#E6DDCE] py-[17px]">How It Works</Link>
-          <Link className="border-b border-[#E6DDCE] py-[17px]">About</Link>
+          <Link to="/services#how-it-works" className="border-b border-[#E6DDCE] py-[17px]">
+            How It Works
+          </Link>
+          <Link to="/about" className="border-b border-[#E6DDCE] py-[17px]">
+            About
+          </Link>
           <Link className="border-b border-[#E6DDCE] py-[17px]">FAQ</Link>
           <Link className="border-b border-[#E6DDCE] py-[17px]">Contact</Link>
           <button className="bg-orange text-ink text-center font-bold p-[17px] m-4 ">

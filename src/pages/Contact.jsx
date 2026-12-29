@@ -1,7 +1,37 @@
+import { useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { services } from "../data/services";
 
 export default function Contact() {
+  const [status, setStatus] = useState("idle");
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    setStatus("sending");
+
+    const formData = new FormData(form);
+    formData.set("services", formData.getAll("services").join(", "));
+    formData.append("access_key", import.meta.env.VITE_WEB3FORMS_KEY);
+    formData.append("subject", "New enquiry from the Vanguard website");
+
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+      const data = await res.json();
+
+      if (data.success) {
+        form.reset();
+        setStatus("success");
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
+  }
   const field =
     "mt-2 w-full border border-[#DDD3C3] bg-card p-3 text-sm font-normal outline-orange";
 
@@ -17,7 +47,9 @@ export default function Contact() {
         Let’s make your book easier to discover
       </h1>
 
-      <form className="mt-10 max-w-[820px] space-y-6 text-xs font-bold text-ink">
+      <form
+        onSubmit={handleSubmit}
+        className="mt-10 max-w-[820px] space-y-6 text-xs font-bold text-ink">
         <div className="grid gap-6 md:grid-cols-2 md:gap-4">
           <label>
             Name *
@@ -54,7 +86,6 @@ export default function Contact() {
             </select>
           </label>
         </div>
-
         <fieldset>
           <legend className="mb-3 text-sm">Services needed (optional)</legend>
           <div className="flex flex-wrap gap-2">
@@ -73,7 +104,6 @@ export default function Contact() {
             ))}
           </div>
         </fieldset>
-
         <label className="block">
           Message *
           <textarea name="message" rows={4} required className={field} />
@@ -81,11 +111,14 @@ export default function Contact() {
 
         <button
           type="submit"
+          disabled={status === "sending"}
           className="inline-flex cursor-pointer items-center gap-2 bg-orange px-6 py-3 text-sm">
-          Send enquiry
-          <ArrowRight size={16} strokeWidth={1.5} />
+          {status === "sending" ? "Sending…" : "Send enquiry"}
         </button>
-
+        <p role="status">
+          {status === "success" && "Thank you. Your enquiry has been sent."}
+          {status === "error" && "Something went wrong. Please try again or email us."}
+        </p>
         <p className="font-normal">We only use your details to reply to your enquiry.</p>
       </form>
     </main>

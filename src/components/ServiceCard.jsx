@@ -1,6 +1,6 @@
 export default function ServiceCard({ service, index }) {
   return (
-    <div className="border-t border-orange bg-card py-[36px] px-[30px] text-ink space-y-[18px] md:space-y-[22px] ">
+    <div className="h-full border-t border-orange bg-card py-[36px] px-[30px] text-ink space-y-[18px] md:space-y-[22px] ">
       <p className="font-heading font-semibold text-[22px] ">{String(index).padStart(2, "0")}</p>
       <h3 className="font-heading text-[28px] md:text-[32px] font-semibold leading-none ">
         {service.title}
