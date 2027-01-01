@@ -64,7 +64,7 @@ export default function Navbar() {
           <div
             onClick={() => setOpen(false)}
             aria-hidden="true"
-            className="flex-1 bg-ink/40 backdrop-blur-md md:hidden"
+            className="flex-1 bg-ink/3uad0 backdrop-blur-sm md:hidden"
           />
         </>
       )}
