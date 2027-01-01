@@ -50,11 +50,15 @@ export default function Navbar() {
           <Link to="/about" className="border-b border-[#E6DDCE] py-[17px]">
             About
           </Link>
-          <Link className="border-b border-[#E6DDCE] py-[17px]">FAQ</Link>
-          <Link className="border-b border-[#E6DDCE] py-[17px]">Contact</Link>
-          <button className="bg-orange text-ink text-center font-bold p-[17px] m-4 ">
+          <Link to="/packages#faq" className="border-b border-[#E6DDCE] py-[17px]">
+            FAQ
+          </Link>
+          <Link to="/contact" className="border-b border-[#E6DDCE] py-[17px]">
+            Contact
+          </Link>
+          <Link to="/contact" className="bg-orange text-ink text-center font-bold p-[17px] m-4 ">
             Book a Visibility Audit
-          </button>
+          </Link>
         </nav>
       )}
     </div>
