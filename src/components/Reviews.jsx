@@ -5,19 +5,19 @@ export default function Reviews() {
     {
       image: "/images/author-1.jpeg",
       words:
-        "Every author hopes to reach the right readers. I appreciate the thoughtful, organised and professional effort to understand my book, find suitable promotional opportunities and help it reach a wider audience.",
+        "Every author hopes to reach the right readers. I appreciate Adimarld for the thoughtful, organised and professional effort to understand my book, find suitable promotional opportunities and help it reach a wider audience.",
       name: "Nita Prose",
     },
     {
       image: "/images/author-2.jpeg",
       words:
-        "Building an author presence takes more than publishing a book. I appreciated the focus on presenting my work professionally and reaching more readers, which showed me the value of a well-structured marketing strategy.",
+        "Working with **Adimarld** has shown me that building an author presence goes beyond simply publishing a book. I appreciated the thoughtful approach to promoting my work, presenting it professionally, and helping me connect with more readers. Their understanding of book promotion made the entire process feel more purposeful.",
       name: "Julia Donaldson",
     },
     {
       image: "/images/author-3.jpeg",
       words:
-        "Every book deserves to find its audience. I appreciate the thoughtful planning, creative presentation and commitment to turning an author's vision into a marketing strategy that helps readers discover it.",
+        "Every book deserves to find its audience, and working with **Adimarld** has reinforced that belief. I appreciate their thoughtful approach to book promotion, creative presentation, and the effort they put into turning an author's vision into a strategy that helps more readers discover their work.",
       name: "Holly Ringland ",
     },
     {
