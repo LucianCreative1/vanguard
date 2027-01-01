@@ -59,39 +59,23 @@ export default function Home() {
           <div className="flex flex-wrap items-center justify-between w-full space-y-4">
             <img
               className="md:w-50 md:h-20 w-30"
-              src="/public/images/kindle-direct-publishing.png"
+              src="/images/kindle-direct-publishing.png"
               alt="kindle-direct-publishing.png"
             />
             <img
               className="md:w-30 md:h-20 w-20 h-15"
-              src="/public/images/bloomsbury-figure.png"
+              src="/images/bloomsbury-figure.png"
               alt="bloomsbury-figure.png"
             />
-            <img
-              className="md:w-55 w-30"
-              src="/public/images/harpercollins.png"
-              alt="harpercollins.png"
-            />
-            <img
-              className="md:w-20 md:h-25 h-15"
-              src="/public/images/penguin.png"
-              alt="penguin.png"
-            />
+            <img className="md:w-55 w-30" src="/images/harpercollins.png" alt="harpercollins.png" />
+            <img className="md:w-20 md:h-25 h-15" src="/images/penguin.png" alt="penguin.png" />
             <img
               className="md:w-25 md:h-25 w-20"
-              src="/public/images/pink-unicorn.png"
+              src="/images/pink-unicorn.png"
               alt="pink-unicorn.png"
             />
-            <img
-              className="md:w-20 md:h-25 h-15"
-              src="/public/images/puffin.png"
-              alt="puffin.png"
-            />
-            <img
-              className="md:w-20 md:h-25 h-15"
-              src="/public/images/steidl.png"
-              alt="steidl.png"
-            />
+            <img className="md:w-20 md:h-25 h-15" src="/images/puffin.png" alt="puffin.png" />
+            <img className="md:w-20 md:h-25 h-15" src="/images/steidl.png" alt="steidl.png" />
           </div>
         </section>
       </Reveal>

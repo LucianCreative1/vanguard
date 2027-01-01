@@ -58,7 +58,7 @@ export default function About() {
         <Reveal>
           <div className="flex flex-col md:flex-row gap-10 mt-8">
             <img
-              src="/public/images/vanguard-founder.jpeg"
+              src="/images/vanguard-founder.jpeg"
               alt="vanguard-founder.jpeg"
               className="aspect-4/5 object-cover w-full h-[525px] "
             />

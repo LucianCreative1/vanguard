@@ -21,8 +21,8 @@ export default function Trailers() {
         {trailers.map((number, index) => (
           <Reveal key={number} delay={index * 75}>
             <video
-              src={`/public/videos/trailer-${number}.mp4`}
-              poster={`/public/videos/trailer-${number}.png`}
+              src={`/videos/trailer-${number}.mp4`}
+              poster={`/videos/trailer-${number}.png`}
               preload="none"
               controls
               playsInline
