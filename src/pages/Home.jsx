@@ -116,24 +116,27 @@ export default function Home() {
 
       <section className="bg-beige py-[64px] px-[24px] md:pt-[96px] md:px-[8%] text-ink">
         <Reveal>
-          <h5 className="font-heading font-semibold text-[40px] md:text-[68px] mb-[32px]  ">
-            Featured books
-          </h5>
-          <div className="hidden md:flex items-center gap-2 w-full justify-end mb-6">
-            <button
-              onClick={() => scroll(-1)}
-              type="button"
-              aria-label="Previous books"
-              className="group flex w-13 h-13 justify-center items-center rounded-full border border-orange bg-transparent cursor-pointer ">
-              <ArrowLeft size={20} className="transition-transform group-hover:-translate-x-1" />
-            </button>
-            <button
-              onClick={() => scroll(1)}
-              type="button"
-              aria-label="Next books"
-              className="group flex w-13 h-13 rounded-full border justify-center items-center border-orange bg-transparent cursor-pointer ">
-              <ArrowRight size={20} className="transition-transform group-hover:translate-x-1" />
-            </button>
+          <div className="mb-6 flex w-full items-center justify-between gap-3">
+            <h5 className="font-heading text-[30px] font-semibold whitespace-nowrap md:mb-[32px] md:w-full md:text-[68px]">
+              Featured books
+            </h5>
+
+            <div className="flex shrink-0 items-center justify-end gap-2 ">
+              <button
+                onClick={() => scroll(-1)}
+                type="button"
+                aria-label="Previous books"
+                className="group hidden md:flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-orange bg-transparent md:h-13 md:w-13">
+                <ArrowLeft className="size-4 transition-transform group-hover:-translate-x-1 md:size-5" />
+              </button>
+              <button
+                onClick={() => scroll(1)}
+                type="button"
+                aria-label="Next books"
+                className="group flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-orange bg-transparent md:h-13 md:w-13">
+                <ArrowRight className="size-4 transition-transform group-hover:translate-x-1 md:size-5" />
+              </button>
+            </div>
           </div>
         </Reveal>
         <div
