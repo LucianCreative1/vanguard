@@ -65,7 +65,7 @@ const heading =
 export default function Packages() {
   return (
     <main className="text-ink">
-      <section className="bg-beige px-[8%] py-16 md:py-[120px]">
+      <section className="bg-beige px-[8%] py-32.5">
         <Reveal>
           <p className={eyebrow}>— PACKAGES</p>
           <h1 className={heading}>Choose the support your book needs</h1>
