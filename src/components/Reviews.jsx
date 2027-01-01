@@ -11,7 +11,7 @@ export default function Reviews() {
     {
       image: "/images/author-2.jpeg",
       words:
-        "Working with Adimarld has shown me that building an author presence goes beyond simply publishing a book. I appreciated the thoughtful approach to promoting my work, presenting it professionally, and helping me connect with more readers. Their understanding of book promotion made the entire process feel more purposeful.",
+        "Working with Adimarld has shown me that building an author presence goes beyond simply publishing a book. I appreciated the thoughtful approach to promoting my work, presenting it professionally, and helping me connect with more readers. His understanding of book promotion made the entire process feel more purposeful.",
       name: "Julia Donaldson",
     },
     {
