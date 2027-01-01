@@ -11,13 +11,13 @@ export default function Reviews() {
     {
       image: "/images/author-2.jpeg",
       words:
-        "Working with **Adimarld** has shown me that building an author presence goes beyond simply publishing a book. I appreciated the thoughtful approach to promoting my work, presenting it professionally, and helping me connect with more readers. Their understanding of book promotion made the entire process feel more purposeful.",
+        "Working with Adimarld has shown me that building an author presence goes beyond simply publishing a book. I appreciated the thoughtful approach to promoting my work, presenting it professionally, and helping me connect with more readers. Their understanding of book promotion made the entire process feel more purposeful.",
       name: "Julia Donaldson",
     },
     {
       image: "/images/author-3.jpeg",
       words:
-        "Every book deserves to find its audience, and working with **Adimarld** has reinforced that belief. I appreciate their thoughtful approach to book promotion, creative presentation, and the effort they put into turning an author's vision into a strategy that helps more readers discover their work.",
+        "Every book deserves to find its audience, and working with Adimarld has reinforced that belief. I appreciate their thoughtful approach to book promotion, creative presentation, and the effort they put into turning an author's vision into a strategy that helps more readers discover their work.",
       name: "Holly Ringland ",
     },
     {
