@@ -114,7 +114,7 @@ export default function Home() {
 
       <Trailers />
 
-      <section className="bg-beige py-[64px] px-[24px] md:py-[96px] md:px-[8%] text-ink">
+      <section className="bg-beige py-[64px] px-[24px] md:pt-[96px] md:px-[8%] text-ink">
         <Reveal>
           <h5 className="font-heading font-semibold text-[40px] md:text-[68px] mb-[32px]  ">
             Featured books
@@ -141,7 +141,11 @@ export default function Home() {
           className="flex gap-5 md:gap-8 flex-row overflow-x-scroll overflow-y-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {books.map((book, index) => (
             <Reveal key={book.id} delay={(index % 4) * 75} className="shrink-0">
-              <img src={book.image} alt={book.title} className="h-[400px]" />
+              <img
+                src={book.image}
+                alt={book.title}
+                className="h-[230px] w-auto max-w-none md:h-[340px]"
+              />
             </Reveal>
           ))}
         </div>

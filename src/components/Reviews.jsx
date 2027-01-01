@@ -29,7 +29,7 @@ export default function Reviews() {
   ];
 
   return (
-    <section className="bg-beige text-ink py-[96px] px-[8%] ">
+    <section className="bg-beige text-ink md:py-[96px] px-[8%] ">
       <Reveal>
         <p className="text-orange-dark text-[12px] tracking-[5px] font-bold mb-[18px] ">
           — AUTHOR REVIEWS
