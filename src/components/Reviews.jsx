@@ -17,13 +17,13 @@ export default function Reviews() {
     {
       image: "/images/author-3.jpeg",
       words:
-        "Every book deserves to find its audience, and working with Adimarld has reinforced that belief. I appreciate their thoughtful approach to book promotion, creative presentation, and the effort they put into turning an author's vision into a strategy that helps more readers discover their work.",
+        "Every book deserves to find its audience, and working with Adimarld has reinforced that belief. I appreciate his thoughtful approach to book promotion, creative presentation, and the effort he put into turning an author's vision into a strategy that helps more readers discover their work.",
       name: "Holly Ringland ",
     },
     {
       image: "/images/author-4.jpeg",
       words:
-        "Working with Adimarld has been valuable. From market research and Amazon optimisation to book club outreach, a video trailer and email campaigns, they took time to understand my book and handled everything professionally. It wasn't cheap, but I believe the value justified the cost, and I'd recommend them to fellow authors.",
+        "Working with Adimarld has been valuable. From market research and Amazon optimisation to book club outreach, a video trailer and email campaigns, he took time to understand my book and handled everything professionally. It wasn't cheap, but I believe the value justified the cost, and I'd recommend him to fellow authors.",
       name: "Hans Liszikam",
     },
   ];
