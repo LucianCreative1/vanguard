@@ -51,6 +51,9 @@ export default function Navbar() {
             <Link to="/about" className="border-b border-[#E6DDCE] py-[17px]">
               About
             </Link>
+            <Link to="/packages" className="border-b border-[#E6DDCE] py-[17px]">
+              Packages
+            </Link>
             <Link to="/packages#faq" className="border-b border-[#E6DDCE] py-[17px]">
               FAQ
             </Link>
